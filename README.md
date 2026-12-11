@@ -29,10 +29,10 @@
 _Profile details are intentionally unconfigured. Add only information you want to share publicly in `profile.config.json`._
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/generated/profile-status-dark-static.svg?v=93886bfcacac" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/generated/profile-status-light-static.svg?v=098f5722129a" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/profile-status-dark.svg?v=c88c3c0d590e" />
-  <img src="assets/generated/profile-status-light.svg?v=4552f7c6357d" alt="Profile data refresh status" width="960" />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/generated/profile-status-dark-static.svg?v=13e3ca1d4a35" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/generated/profile-status-light-static.svg?v=a732f110abbf" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/profile-status-dark.svg?v=1c6fffa68188" />
+  <img src="assets/generated/profile-status-light.svg?v=f3cae25c25c0" alt="Profile data refresh status" width="960" />
 </picture>
 <!-- profile:about:end -->
 
@@ -57,15 +57,15 @@ _Choose up to six real public repositories in `profile.config.json`._
 ## GitHub Analytics
 <!-- profile:analytics:start -->
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/generated/github-stats-dark-static.svg?v=34cd7427ee96" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/generated/github-stats-light-static.svg?v=f5820a5e5f16" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/github-stats-dark.svg?v=11682375d02b" />
-  <img src="assets/generated/github-stats-light.svg?v=59396c9ddead" alt="Public repository statistics" width="960" />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/generated/github-stats-dark-static.svg?v=146f412d8877" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/generated/github-stats-light-static.svg?v=3fb9683f8da4" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/github-stats-dark.svg?v=62e06db9c829" />
+  <img src="assets/generated/github-stats-light.svg?v=2d356684fd4b" alt="Public repository statistics" width="960" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/contribution-grid-dark.svg?v=ea9d972b609e" />
-  <img src="assets/generated/contribution-grid-light.svg?v=f53957b32fbf" alt="Public contribution calendar for the past 365 days" width="960" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/contribution-grid-dark.svg?v=29cc125d42e4" />
+  <img src="assets/generated/contribution-grid-light.svg?v=e670c74cf1c5" alt="Public contribution calendar for the past 365 days" width="960" />
 </picture>
 
 _Contribution total follows GitHub's public contribution calendar; languages are ranked by each repository's primary language._
@@ -74,8 +74,8 @@ _Contribution total follows GitHub's public contribution calendar; languages are
 ## Contribution Animation
 <!-- profile:snake:start -->
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/generated/contribution-grid-dark.svg?v=ea9d972b609e" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/generated/contribution-grid-light.svg?v=f53957b32fbf" />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/generated/contribution-grid-dark.svg?v=29cc125d42e4" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/generated/contribution-grid-light.svg?v=e670c74cf1c5" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/contribution-snake-dark.svg?v=424beba2da4f" />
   <img src="assets/generated/contribution-snake-light.svg?v=f52d5aad6afc" alt="Animated snake built from the public contribution calendar" width="960" />
 </picture>
